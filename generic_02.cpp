@@ -13,4 +13,5 @@ using T2 = std::common_comparison_category_t<
     std::partial_ordering>;
 
 static_assert(
-    std::is_same_v<T2, std::partial_ordering
+    std::is_same_v<T2, std::partial_ordering);
+
